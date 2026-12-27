@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Gestion</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="reteur">reteur</string>
+    <string name="ajouter_un_employer">Ajouter un Employer</string>
+    <string name="entre_votre_nome">Entre votre Nome</string>
+    <string name="entre_votre_cin">Entre votre CIN</string>
+    <string name="sexe">sexe :</string>
+    <string name="f">F</string>
+    <string name="m">M</string>
+    <string name="ajouter">Ajouter</string>
+</resources>
